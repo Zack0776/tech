@@ -2,7 +2,7 @@
 
 /* ===== CONFIGURAÇÃO ===== */
 // Cole aqui o link de checkout (Hotmart, Kiwify, Stripe, etc.).
-const CHECKOUT_URL = "https://pay.kiwify.com.br/XUzuC1P";
+const CHECKOUT_URL = "https://pay.kiwify.com.br/8mkalZI";
 const PRECO_ATUAL = "R$ 600,00";
 // Use "R$ 2.997,00" SOMENTE se esse valor for realmente praticado. Com null, o preço de referência não aparece.
 const PRECO_REFERENCIA = null;
